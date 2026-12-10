@@ -1,20 +1,6 @@
 /*
- * first-board v1.0 firmware (STM32G431CBT6)
- *
- * What it does:
- *   - Clocks: HSE 12 MHz -> PLL -> 144 MHz SYSCLK, 48 MHz USB.
- *     If the crystal does not start, falls back to HSI16 (144 MHz) and
- *     HSI48 + CRS for USB, and keeps the red ERR LED on.
- *   - Green STAT LED (PB0) blinks at 1 Hz = "firmware is running".
- *   - USB CDC virtual COM port. Open it in any terminal (any baud rate).
- *     When the terminal opens the port, a bring-up report is printed:
- *     clock source, I2C bus scan, SHT40 serial number.
- *   - SHT40 temperature/humidity is read every second and printed.
- *   - USER button (PA0) prints a message and toggles the red ERR LED.
- *   - Terminal keys: i = info again, s = rescan I2C, h = help.
- *
- * Red ERR LED (PB1) is on when: crystal failed, sensor read failed,
- * or the USER button toggled it. A CPU fault also turns it on and halts.
+ * first-board v1.0 bring-up firmware (STM32G431CBT6).
+ * Clock setup, status LEDs, USB serial report and SHT40 readings once per second.
  */
 #include "main.h"
 #include "usbd_cdc_if.h"
