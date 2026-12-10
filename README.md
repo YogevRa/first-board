@@ -57,7 +57,3 @@ Revision 1.0 is manufactured and brought up. Power, USB programming (DFU), USB s
 Temperature and humidity streamed from the board over USB while breathing on the sensor.
 
 <img src="docs/images/breath-test.png" width="60%" alt="SHT40 response to one breath">
-
-## Author
-
-Yogev Raz, Electrical Engineering student, Bar-Ilan University.

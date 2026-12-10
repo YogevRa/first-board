@@ -256,7 +256,7 @@ Bring-up firmware is in [`firmware/`](../firmware). It configures the clocks, en
 |---|---|---|
 | 1.0 | Nov 2026 | First release. 5 PCBs ordered, 2 assembled. Bring-up passed 10 Dec 2026. |
 
-## 15. Planned changes for v1.1
+## 15. Possible improvements
 
 - TVS diode on VBUS and ESD protection on the CC lines
 - RC network between the USB shield and GND
