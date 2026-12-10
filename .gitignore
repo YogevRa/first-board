@@ -1,0 +1,17 @@
+# KiCad local settings, caches, lock files and backups
+*.kicad_prl
+fp-info-cache
+*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files#
+.history/
+*.bak
+
+# Firmware build output
+firmware/build/
+ext/
+
+# OS files
+Thumbs.db
+desktop.ini
