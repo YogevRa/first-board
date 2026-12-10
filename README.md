@@ -31,7 +31,7 @@ Revision 1.0 is manufactured and brought up. Power, USB programming (DFU), USB s
 |---|---|
 | [Specification](docs/SPEC.md) | Power, clocks, pin assignment, interfaces, PCB stackup and layout, bring-up results |
 | [Schematic (PDF)](docs/first-board.pdf) | Full schematic |
-| [Bring-up procedure](docs/bring-up.md) | Power-on checks, step by step |
+| [Bring-up report](docs/bring-up.md) | Tests and measured results, with photos |
 | [Firmware](firmware/README.md) | Bring-up firmware: build and flash instructions |
 
 ## Repository layout
@@ -42,7 +42,7 @@ Revision 1.0 is manufactured and brought up. Power, USB programming (DFU), USB s
 | `manufacturing/` | Files sent to JLCPCB: Gerbers and drill files, BOM, CPL |
 | `firmware/` | Bring-up firmware source and a prebuilt `.hex` |
 | `tools/` | Serial terminal for Windows |
-| `docs/` | Specification, schematic, bring-up procedure, images |
+| `docs/` | Specification, schematic, bring-up report, images |
 
 ## Quick start
 

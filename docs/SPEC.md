@@ -134,7 +134,7 @@ Measured on 10 Dec 2026.
 | I²C | SHT40 found at 0x44, valid readings |
 | LEDs, buttons | Working |
 
-Procedure: [`bring-up.md`](bring-up.md). Firmware: [`firmware/`](../firmware).
+Full report: [`bring-up.md`](bring-up.md). Firmware: [`firmware/`](../firmware).
 
 ## 11. Possible improvements
 
