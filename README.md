@@ -10,7 +10,7 @@ STM32G431 development board with USB-C and an SHT40 temperature and humidity sen
 
 ## Status
 
-Revision 1.0 is manufactured and brought up. Power, USB programming (DFU), USB serial (CDC), the 12 MHz crystal and the I²C sensor were all verified on the first revision. Measured results are in the [specification, section 12](docs/SPEC.md#12-bring-up-results-v10).
+Revision 1.0 is manufactured and brought up. Power, USB programming (DFU), USB serial (CDC), the 12 MHz crystal and the I²C sensor were all verified on the first revision. Measured results are in the [specification, section 10](docs/SPEC.md#10-bring-up-results).
 
 ## Specifications
 
